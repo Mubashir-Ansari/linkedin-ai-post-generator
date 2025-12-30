@@ -1,0 +1,6 @@
+linkedin-posts-482721-c922bccc2828.json
+*.key.json
+__pycache__/
+*.pyc
+.env
+.DS_Store

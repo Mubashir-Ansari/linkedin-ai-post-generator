@@ -1,0 +1,437 @@
+[
+    {
+        "text": "Most software engineers think AI coding makes them faster.\nThey\u2019re wrong\u2026\n\nAI coding increases output.\nBut it also increases issues\u2026\n\nAccording to CodeRabbit report, AI co-authored pull requests created 1.7x more issues than human-only pull requests.\n\nYet AI-generated code often looks correct at a glance.\nWhy?\n\nBecause AI optimizes for surface-level correctness, not deep project context.\nSo AI coding is neither 'good' nor 'bad'.\nIt 'amplifies' patterns (including the wrong ones).",
+        "engagement": 0,
+        "line_count": 10,
+        "language": "English",
+        "tags": [
+            "Software Development",
+            "AI"
+        ]
+    },
+    {
+        "text": "Here\u2019s what engineers should focus on with AI coding (according to CodeRabbit report):\n\n1. Logic and correctness\nLogic and correctness issues were 75% more common in AI co-authored PRs.\nAlgorithm and business logic errors appeared 2.25x more often.\nError and exception-handling gaps were 2x higher.\nNull-pointer risks, misconfigurations, dependency ordering, and concurrency mistakes all showed large increases.",
+        "engagement": 0,
+        "line_count": 5,
+        "language": "English",
+        "tags": [
+            "Software Development",
+            "AI"
+        ]
+    },
+    {
+        "text": "2. Code quality and maintainability\nReadability issues were over 3x higher in AI PRs.\nFormatting problems appeared 2.66x more often.\nNaming inconsistencies were nearly 2x higher.\nUnused or redundant code increased as well.\n\nThese issues don\u2019t always break production immediately.\nBut they slow reviews and compound technical debt.",
+        "engagement": 0,
+        "line_count": 5,
+        "language": "English",
+        "tags": [
+            "Software Development",
+            "Clean Code"
+        ]
+    },
+    {
+        "text": "3. Security risks\nSecurity findings were about 1.5x higher overall in AI PRs.\nImproper password handling appeared 2x more often.\nInsecure references, injection risks, and insecure deserialization also increased.\n\nNone of these are new vulnerabilities.\nThey just appear more frequently with AI assistance.",
+        "engagement": 0,
+        "line_count": 5,
+        "language": "English",
+        "tags": [
+            "Database and Security",
+            "AI"
+        ]
+    },
+    {
+        "text": "4. Performance inefficiencies\nPerformance issues were rare.\nBut excessive I/O operations were 8x more common in AI-authored PRs.\n\nThis shows AI\u2019s tendency to favor clarity over efficiency unless told otherwise.",
+        "engagement": 0,
+        "line_count": 6,
+        "language": "English",
+        "tags": [
+            "Clean Code",
+            "AI"
+        ]
+    },
+    {
+        "text": "5. Review workload and variance\nAt the 90th percentile, AI PRs had 2x more issues than human PRs.\nThis creates 'busy' reviews that slow pipelines and raise defect risk.",
+        "engagement": 0,
+        "line_count": 3,
+        "language": "English",
+        "tags": [
+            "Software Development",
+            "AI"
+        ]
+    },
+    {
+        "text": "So how do you scale safely with AI coding?\nYou don\u2019t remove reviews. Instead you strengthen them:\nProvide upfront project context and constraints.\nEnforce formatting, naming, and structure with CI policies.\nAdd safety rails for error handling, nullability, and control flow.\nCodify security defaults instead of relying on AI suggestions.\nUse AI-aware code reviews to catch AI-specific failure modes.\n\nThe teams that benefit most from AI aren\u2019t writing more code.\nThey\u2019re catching the right issues earlier.\n\nHow do you achieve quality with AI coding?",
+        "engagement": 0,
+        "line_count": 8,
+        "language": "English",
+        "tags": [
+            "Software Development",
+            "AI"
+        ]
+    },
+    {
+        "text": "If you want to understand databases better, read this:\n\nIndexes are not magic.\nThey are tradeoffs.\n\nIndexes:\n1. Speed up reads\n2. Slow down writes\n3. Consume storage\n\nUse indexes when:\n1. You filter frequently\n2. You join on columns\n3. You sort often\n\nAvoid indexes when:\n1. Table is small\n2. Writes dominate\n3. Column has low cardinality\n\nMeasure before adding.\nRemove unused ones.",
+        "engagement": 0,
+        "line_count": 5,
+        "language": "English",
+        "tags": [
+            "Software Development",
+            "AI"
+        ]
+    },
+    {
+        "text": "Most engineers misuse caching.\n\nCaching is not about speed.\nIt is about avoiding work.\n\nUse cache when:\n1. Computation is expensive\n2. Data changes infrequently\n3. Read traffic is high\n\nAvoid cache when:\n1. Data must be perfectly fresh\n2. Cache invalidation is complex\n\nThe hardest problem in CS is still cache invalidation.",
+        "engagement": 0,
+        "line_count": 9,
+        "language": "English",
+        "tags": []
+    },
+    {
+        "text": "If your API feels slow, it probably is.\n\nCommon mistakes:\n1. Chatty APIs\n2. Over-fetching data\n3. No pagination\n4. No compression\n\nFixes:\n1. Batch requests\n2. Use pagination\n3. Enable gzip or brotli\n4. Add caching headers",
+        "engagement": 0,
+        "line_count": 7,
+        "language": "English",
+        "tags": [
+            "Software Development",
+            "Clean Code"
+        ]
+    },
+    {
+        "text": "Most outages are not caused by bugs.\n\nThey are caused by:\n1. Bad configs\n2. Missing limits\n3. Cascading failures\n\nProduction safety tips:\n1. Set timeouts\n2. Add retries with backoff\n3. Enforce rate limits\n4. Use circuit breakers\n\nDesign for failure.",
+        "engagement": 0,
+        "line_count": 7,
+        "language": "English",
+        "tags": [
+            "Software Development"
+        ]
+    },
+    {
+        "text": "If you want reliable systems, learn idempotency.\n\nIdempotent means:\nDoing the same thing twice has the same effect as once.\n\nExamples:\n1. PUT instead of POST\n2. Idempotency keys\n3. Deduplication logic\n\nWithout it:\nRetries create bugs.\nPayments double-charge.\nData corrupts.",
+        "engagement": 0,
+        "line_count": 9,
+        "language": "English",
+        "tags": [
+            "Software Development",
+            "Clean Code"
+        ]
+    },
+    {
+        "text": "Logging is not observability.\n\nLogs tell you what happened.\nMetrics tell you how often.\nTraces tell you where.\n\nGood observability needs all three.\n\nIf you only log errors, you are debugging blind.",
+        "engagement": 0,
+        "line_count": 5,
+        "language": "English",
+        "tags": [
+            "Software Development",
+            "AI"
+        ]
+    },
+    {
+        "text": "Microservices don\u2019t fix bad architecture.\n\nThey amplify it.\n\nBefore splitting services:\nFix boundaries.\nStabilize data models.\nImprove observability.\n\nOtherwise you get distributed monoliths and debugging hell.",
+        "engagement": 0,
+        "line_count": 5,
+        "language": "English",
+        "tags": [
+            "Software Development"
+        ]
+    },
+    {
+        "text": "Prompts don\u2019t replace engineering.\n\nThey amplify it.\n\nClear constraints create good output.\nMissing context creates bugs.\n\nAI follows structure.",
+        "engagement": 0,
+        "line_count": 5,
+        "language": "English",
+        "tags": [
+            "Software Development",
+            "AI"
+        ]
+    },
+    {
+        "text": "AI coding is neither good nor bad.\n\nIt is a force multiplier.\n\nIt multiplies intent, structure, and discipline.\n\nChoose what you amplify.",
+        "engagement": 0,
+        "line_count": 4,
+        "language": "English",
+        "tags": [
+            "Software Development",
+            "AI"
+        ]
+    },
+    {
+        "text": "Busy pull requests hide risk.\n\nMore lines equal:\n1. Slower reviews\n2. Missed bugs\n\nSmaller PRs win.\n\nHow big are yours?",
+        "engagement": 0,
+        "line_count": 5,
+        "language": "English",
+        "tags": [
+            "Software Development",
+            "Clean Code"
+        ]
+    },
+    {
+        "text": "Vibe coding works best for:\n1. Prototypes\n2. Internal tools\n3. Exploration\n\nIt fails at:\n1. Edge cases\n2. Long-term maintenance\n\nIntent still needs review.\n\nWhere do you use it?",
+        "engagement": 0,
+        "line_count": 6,
+        "language": "English",
+        "tags": [
+            "Software Development",
+            "Product Development"
+        ]
+    },
+    {
+        "text": "AI-generated code often looks correct.\n\nThat is the danger.\n\nSurface-level correctness hides:\n1. Logic bugs\n2. Missing context\n\nTrust but verify.\n\nWhat did AI miss last time?",
+        "engagement": 0,
+        "line_count": 5,
+        "language": "English",
+        "tags": [
+            "Software Development",
+            "AI"
+        ]
+    },
+    {
+        "text": "Code reviews matter more with AI.\n\nBecause output volume increases.\n\nFocus reviews on:\n1. Logic\n2. Security\n3. Maintainability\n\nSpeed without quality is debt.\n\nHow do you review AI code?",
+        "engagement": 0,
+        "line_count": 6,
+        "language": "English",
+        "tags": [
+            "Software Development",
+            "AI"
+        ]
+    },
+    {
+        "text": "AI increases output.\n\nNot quality by default.\n\nQuality comes from:\n1. Tests\n2. Standards\n3. Constraints\n\nTools don\u2019t replace discipline.\n\nWhat guardrails do you use?",
+        "engagement": 0,
+        "line_count": 5,
+        "language": "English",
+        "tags": [
+            "Software Development",
+            "AI"
+        ]
+    },
+    {
+        "text": "The best engineers don\u2019t write more code.\n\nThey remove the right code.\n\nAI makes deletion harder.\n\nResist code inflation.\n\nWhat did you delete recently?",
+        "engagement": 0,
+        "line_count": 4,
+        "language": "English",
+        "tags": [
+            "Software Development",
+            "AI"
+        ]
+    },
+    {
+        "text": "AI-aware teams update processes.\n\nThey don\u2019t just add tools.\n\nChanges include:\n1. Review checklists\n2. CI enforcement\n3. Security defaults\n\nProcess scales quality.\n\nWhat did you change?",
+        "engagement": 0,
+        "line_count": 5,
+        "language": "English",
+        "tags": [
+            "Software Development",
+            "AI"
+        ]
+    },
+    {
+        "text": "AI coding doesn\u2019t replace engineers.\n\nIt replaces unreviewed code.\n\nAI amplifies:\n1. Good structure\n2. Bad habits\n\nWithout boundaries,\nAI ships technical debt faster.\n\nHow do you guide it?",
+        "engagement": 0,
+        "line_count": 5,
+        "language": "English",
+        "tags": [
+            "Software Development",
+            "AI"
+        ]
+    },
+    {
+        "text": "If your system needs a runbook,\nwrite it before the outage.\n\nRunbooks:\n1. Reduce panic\n2. Speed recovery\n\nThe best time to write them is now.\n\nDo you have one?",
+        "engagement": 0,
+        "line_count": 5,
+        "language": "English",
+        "tags": [
+            "Software Development",
+            "AI"
+        ]
+    },
+    {
+        "text": "Most performance issues are I/O bound.\n\nNot CPU.\n\nCommon culprits:\n1. Network calls\n2. Disk access\n3. Chatty services\n\nOptimize where it waits.\n\nWhat was your biggest bottleneck?",
+        "engagement": 0,
+        "line_count": 7,
+        "language": "English",
+        "tags": [
+            "Software Development",
+            "Clean Code"
+        ]
+    },
+    {
+        "text": "Abstractions are expensive.\n\nThey hide complexity,\nbut they also hide costs.\n\nUse abstractions when:\n1. The boundary is stable\n2. The benefit is clear\n\nAvoid them when:\n1. Requirements churn\n2. Performance matters\n\nWhich abstraction hurt you?",
+        "engagement": 0,
+        "line_count": 6,
+        "language": "English",
+        "tags": [
+            "Software Development",
+            "AI"
+        ]
+    },
+    {
+        "text": "Docs are part of the product.\n\nUndocumented systems:\n1. Slow onboarding\n2. Tribal knowledge\n\nGood docs:\n1. Explain why\n2. Show examples\n3. Stay close to code\n\nWhat docs are missing?",
+        "engagement": 0,
+        "line_count": 5,
+        "language": "English",
+        "tags": [
+            "Software Development",
+            "Clean Code"
+        ]
+    },
+    {
+        "text": "If you can\u2019t deploy on Friday,\nyou are doing it wrong.\n\nSafe deploys need:\n1. Small changes\n2. Rollbacks\n3. Monitoring\n\nFearless deploys equal mature teams.\n\nCan you deploy anytime?",
+        "engagement": 0,
+        "line_count": 5,
+        "language": "English",
+        "tags": [
+            "Software Development"
+        ]
+    },
+    {
+        "text": "CI pipelines are production systems.\n\nIf they are flaky:\n1. Teams lose trust\n2. Speed drops\n\nInvest in:\n1. Deterministic tests\n2. Parallelism\n3. Fast feedback\n\nHow healthy is your CI?",
+        "engagement": 0,
+        "line_count": 6,
+        "language": "English",
+        "tags": [
+            "Software Development"
+        ]
+    },
+    {
+        "text": "If everything is high priority,\nnothing is.\n\nEngineering focus requires:\n1. Clear ownership\n2. Explicit tradeoffs\n3. Saying no\n\nContext switching kills throughput.\n\nHow do you protect focus?",
+        "engagement": 0,
+        "line_count": 6,
+        "language": "English",
+        "tags": [
+            "Software Development"
+        ]
+    },
+    {
+        "text": "Schema migrations break prod more than code.\n\nReasons:\n1. Long locks\n2. Backward incompatibility\n\nSafer approach:\n1. Expand\n2. Migrate\n3. Contract\n\nZero-downtime is a process.\n\nWhat migration failed you?",
+        "engagement": 0,
+        "line_count": 7,
+        "language": "English",
+        "tags": [
+            "Software Development",
+            "Database and Security"
+        ]
+    },
+    {
+        "text": "Retries are dangerous.\n\nWithout backoff they:\n1. Amplify outages\n2. Overload systems\n\nAlways add:\n1. Exponential backoff\n2. Jitter\n3. Max retry limits\n\nWhere did retries bite you?",
+        "engagement": 0,
+        "line_count": 5,
+        "language": "English",
+        "tags": [
+            "Clean Code"
+        ]
+    },
+    {
+        "text": "If you don\u2019t measure latency,\nyou don\u2019t control it.\n\nUsers feel latency before failures.\n\nTrack:\n1. p50\n2. p95\n3. p99\n\nAverages lie.\n\nWhat latency do you watch?",
+        "engagement": 0,
+        "line_count": 5,
+        "language": "English",
+        "tags": [
+            "Data Analysis",
+            "Job Search"
+        ]
+    },
+    {
+        "text": "Feature flags are not just toggles.\n\nThey are control systems.\n\nUse them to:\n1. Roll out safely\n2. A/B test\n3. Kill bad features fast\n\nAbuse them and you get:\n1. Hidden complexity\n2. Dead code\n\nHow do you manage flags?",
+        "engagement": 0,
+        "line_count": 8,
+        "language": "English",
+        "tags": [
+            "Software Development"
+        ]
+    },
+    {
+        "text": "If your tests are slow, they are lying to you.\n\nFast tests:\n1. Run locally\n2. Fail quickly\n3. Are deterministic\n\nSlow tests:\n1. Get skipped\n2. Get ignored\n3. Rot silently\n\nInvest in test speed.\n\nWhat slowed your tests down?",
+        "engagement": 0,
+        "line_count": 10,
+        "language": "English",
+        "tags": [
+            "Software Development",
+            "Clean Code"
+        ]
+    },
+    {
+        "text": "If you want to learn how the OSI model works, read this:\n\nThe OSI model has 7 layers explaining how data moves through networks.\n\n7. Application layer handles app-level protocols like HTTP and SMTP.\n6. Presentation layer handles encryption, compression, translation.\n5. Session layer manages sessions and checkpoints.\n4. Transport layer ensures reliable delivery using TCP or UDP.\n3. Network layer routes packets using IP.\n2. Data link layer delivers frames using MAC addresses.\n1. Physical layer handles cables, signals, and bits.\n\nMnemonic: Please Do Not Throw Sausage Pizza Away.\n\nWhat else would you add?",
+        "engagement": 0,
+        "line_count": 12,
+        "language": "English",
+        "tags": [
+            "Software Development"
+        ]
+    },
+    {
+        "text": "15 heuristics to ace system design interviews:\n\n1. Latency plus global equals CDN\n2. Read bottleneck equals cache\n3. Write spike equals queue\n4. Distributed transactions equal saga\n5. ACID plus relational equals SQL\n6. Flexible scale equals NoSQL\n7. SQL scale equals sharding\n8. Load growth equals scale out\n9. Traffic reliability equals load balancing\n10. Core failure equals redundancy\n11. Durability equals replication\n12. Request spike equals throttling\n13. Load spike equals autoscaling\n14. Realtime updates equals WebSockets\n15. Retry safety equals idempotency\n\nThese are heuristics.\nThe correct solution depends on requirements.\n\nWhat\u2019s missing?",
+        "engagement": 0,
+        "line_count": 15,
+        "language": "English",
+        "tags": [
+            "Software Development",
+            "Job Search"
+        ]
+    },
+    {
+        "text": "If I had to scale a site from 0 to 1 million users,\nhere's what I'd do:\n\nThere are different ways to scale and this is just one of them.\nThe best solution and numbers will depend on your needs.\nKeep it simple and avoid over-engineering.\n\nRemember, everything is a tradeoff.\n\nWhat else would you add?",
+        "engagement": 0,
+        "line_count": 5,
+        "language": "English",
+        "tags": [
+            "Software Development"
+        ]
+    },
+    {
+        "text": "If you want to debug effectively,\ntry these 8 prompts:\n\n1. Bug Fix\nHelp me figure out why this code isn\u2019t working and explain the fix like I\u2019m five: [your code snippet].\n\n2. Error Message\nI get the following error in my application: [error message]. What does it mean, and how can I fix it?\n\n3. Edge Case Test\nGenerate test cases including edge cases for the following code or feature: [description or code].\n\n4. Code Review\nReview this code for potential bugs, security issues, or bad practices: [your code].\n\n5. Code Explainer\nCan you explain what this code does, step by step, in simple terms? [paste code].\n\n6. Edge Case Checker\nHere\u2019s what my function is supposed to do: [brief description]. I think it handles all cases. Can you challenge that assumption and point out any edge cases I might have missed?\n\n7. Assumption Checker\nI suspect the bug is in [part of code] because I assumed [X]. What assumptions in my code could be wrong?\n\n8. Debugging Advisor\nI\u2019m facing a tricky issue where [describe symptom]. What steps would you suggest to debug this problem?\n\nTips:\n1. Give specific inputs for good results.\n2. Retry until you\u2019re happy with the output.\n3. Don\u2019t blindly follow suggestions; use judgement.\n\nWhat else should make this list?",
+        "engagement": 0,
+        "line_count": 9,
+        "language": "English",
+        "tags": [
+            "Clean Code"
+        ]
+    },
+    {
+        "text": "Replication vs Partitioning vs Sharding:\n\nReplication:\n1. Copy data\n2. Boost availability and read throughput\n\nPartitioning:\n1. Split data on a single node\n2. Improve performance within one node\n\nSharding:\n1. Split and distribute data\n2. Scale out when a single node is not enough\n\nWhat else would you add?",
+        "engagement": 0,
+        "line_count": 9,
+        "language": "English",
+        "tags": [
+            "Database and Security"
+        ]
+    },
+    {
+        "text": "Most people think concurrency and parallelism are the same.\nThey\u2019re not.\n\nConcurrency is about switching between tasks.\nParallelism is about running tasks simultaneously.\n\nConcurrency creates the illusion of parallel execution.\nPerformance drops when task count increases because tasks wait for CPU time.\n\nParallelism works best for CPU-intensive tasks but still requires coordination.\n\nScalable systems combine both.\n\n1. Synchronization techniques\nUse primitives to coordinate shared resources.\nA mutex allows one thread at a time.\nA semaphore limits concurrent access.\n\n2. Lock-free mechanisms\nGo enables concurrency without explicit locks.\nGoroutines are lightweight threads.\nChannels allow safe communication.\n\n3. Software architecture\nSystems must be designed for concurrency and parallelism.\nLoad balancers use non-blocking I/O.\nServers use event-driven or multithreaded models.\n\nThe highest throughput systems keep tasks parallel and busy.\n\nWhat else would you add?",
+        "engagement": 0,
+        "line_count": 13,
+        "language": "English",
+        "tags": [
+            "Software Development"
+        ]
+    },
+    {
+        "text": "If you want to become good at vibe coding, read this:\n\nImagine describing an app in plain English and everything gets built:\n1. Frontend, backend, database\n2. Auth, payments, hosting\n\nThat\u2019s 'Anything'.\n\nIt already has:\n1. 700,000+ users\n2. 20,000+ new projects daily\n\nThey are releasing Max, an autonomous AI software engineer.\nMax logs in, clicks, fills forms, tests checkout, and fixes issues.\n\nIt works independently for up to 4 hours with over 97 percent success.\nYou can run up to 3 agents in parallel.",
+        "engagement": 0,
+        "line_count": 9,
+        "language": "English",
+        "tags": [
+            "Software Development",
+            "AI"
+        ]
+    },
+    {
+        "text": "12 security tips that will make you a 10x software engineer:\n\nMost engineers know security matters, but many still:\n1. Share passwords over chat\n2. Store secrets insecurely\n3. Over-assign access\n4. Lack audit trails\n\nPassbolt solves this:\n1. Secure credential sharing\n2. Client-side encryption\n3. Full audit logs\n4. Mandatory rotation\n5. CI/CD integration\n6. Self-host or EU cloud\n7. Fully open source with audits\n\nIf your team still shares credentials the old way, it\u2019s time to fix it.\n\nHave you tried it?",
+        "engagement": 0,
+        "line_count": 9,
+        "language": "English",
+        "tags": [
+            "Software Development",
+            "Database and Security"
+        ]
+    },
+    {
+        "text": "If you want to become good at code reviews, read this:\n\nA code review is when someone other than the author reviews code.\n\nBenefits:\n1. Improve quality\n2. Learn from others\n\nHelpful feedback templates:\n1. I think it\u2019d be better if we...\n2. This wouldn\u2019t work because...\n3. Great catch, one suggestion...\n4. Let\u2019s refactor this...\n5. Do we have a test for this?\n6. This part is hard to follow...\n7. Let\u2019s avoid technical debt...\n8. Let\u2019s align with standards...\n9. I noticed a performance issue...\n\nCode review is about teamwork, not conflict.\n\nWhat else would you add?",
+        "engagement": 0,
+        "line_count": 9,
+        "language": "English",
+        "tags": [
+            "Software Development",
+            "Clean Code"
+        ]
+    }
+]
